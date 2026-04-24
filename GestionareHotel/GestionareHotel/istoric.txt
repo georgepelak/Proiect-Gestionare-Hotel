@@ -1,0 +1,2 @@
+[24/09/2025 22:30:36] Rezervare | Camera 214 | Client: Pelak Georgeta | Zile: 5 | Check-in: 3/12/2025 | Cost: 1068.75 RON
+[24/09/2025 22:31:30] Eliberare | Camera 239 | Client: Pelak George | Zile: 5 | Check-in: 28/9/2025 | Cost: 950.00 RON

@@ -1,0 +1,7 @@
+Raport rezervari hotel
+======================
+Camera 203 | Pelak Gabriel | Zile: 7 | Check-in: 12/12/2025 | Cost: 1496.25 RON
+Camera 214 | Pelak Georgeta | Zile: 5 | Check-in: 3/12/2025 | Cost: 1068.75 RON
+Camera 412 | Popescu Ion | Zile: 4 | Check-in: 29/9/2025 | Cost: 855.00 RON
+Camera 503 | Oprita Claudiu | Zile: 4 | Check-in: 30/9/2025 | Cost: 855.00 RON
+Camera 507 | Pelak George | Zile: 6 | Check-in: 15/10/2025 | Cost: 1282.50 RON
